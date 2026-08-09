@@ -5,7 +5,7 @@
     "category": "Business",
     "pricing": "Free",
     "markets": ["Switzerland"],
-    "discoverability": "Public",
+    "discoverability": "Direct link only",
     "minimumOs": "Windows 10",
     "requirements": [
       "Classic desktop Microsoft Outlook 2016 or later",
