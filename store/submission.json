@@ -1,0 +1,46 @@
+{
+  "product": {
+    "name": "Dobby for Outlook",
+    "publisher": "Sequester AG",
+    "category": "Business",
+    "pricing": "Free",
+    "markets": ["Switzerland"],
+    "discoverability": "Public",
+    "minimumOs": "Windows 10",
+    "requirements": [
+      "Classic desktop Microsoft Outlook 2016 or later",
+      ".NET Framework 4.8",
+      "Internet access to https://pst.sequester.ai",
+      "An authorised Sequester gateway API key",
+      "The new Outlook for Windows is not supported"
+    ]
+  },
+  "package": {
+    "type": "EXE",
+    "architecture": ["x86", "x64"],
+    "language": ["English (United States)", "German (Switzerland)"],
+    "installerParameters": "/quiet /norestart",
+    "uninstallParameters": "/uninstall /quiet /norestart",
+    "versionedUrl": "https://github.com/Sequester-AG/law-dobby-distribution/releases/download/v0.4.0.0/Dobby-Outlook-Setup-0.4.0.0.exe"
+  },
+  "urls": {
+    "website": "https://sequester-ag.github.io/law-dobby-distribution/",
+    "privacyPolicy": "https://sequester-ag.github.io/law-dobby-distribution/privacy/",
+    "support": "https://sequester-ag.github.io/law-dobby-distribution/support/",
+    "license": "https://sequester-ag.github.io/law-dobby-distribution/license/"
+  },
+  "assets": {
+    "storeLogo1x1": "store/assets/store-logo-1x1.png",
+    "screenshots": [
+      "store/assets/screenshot-1.png",
+      "store/assets/screenshot-2.png",
+      "store/assets/screenshot-3.png"
+    ]
+  },
+  "certificationNotes": [
+    "Dobby is a VSTO add-in for classic desktop Outlook and does not support the new Outlook for Windows.",
+    "The add-in creates unsent drafts only and never sends mail automatically.",
+    "Provide Microsoft certification with a time-limited gateway test key in the private certification-notes field. Never place that key in the public listing or installer.",
+    "Select an email in a configured Outlook mailbox, open the Dobby ribbon, and choose Draft Reply to test the main workflow."
+  ]
+}

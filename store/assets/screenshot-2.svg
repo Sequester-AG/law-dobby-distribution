@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#f3f4f6"/>
+  <text x="90" y="90" font-family="Segoe UI, Arial" font-size="46" font-weight="700" fill="#17212b">Add guidance only when a reply needs it</text>
+  <text x="92" y="135" font-family="Segoe UI, Arial" font-size="23" fill="#5c6773">Optional comments let the lawyer supply facts, tone, inclusions, and exclusions.</text>
+  <rect x="70" y="180" width="1780" height="835" rx="22" fill="#151515"/>
+  <rect x="70" y="180" width="1780" height="82" rx="22" fill="#242424"/>
+  <text x="116" y="231" font-family="Segoe UI, Arial" font-size="24" fill="#eee">File</text>
+  <text x="200" y="231" font-family="Segoe UI, Arial" font-size="24" fill="#eee">Home</text>
+  <text x="312" y="231" font-family="Segoe UI, Arial" font-size="24" fill="#eee">Send / Receive</text>
+  <text x="529" y="231" font-family="Segoe UI, Arial" font-size="24" fill="#fff" font-weight="700">Dobby</text>
+  <rect x="525" y="248" width="76" height="4" fill="#4aa8e8"/>
+  <rect x="95" y="276" width="1730" height="92" rx="13" fill="#2b2b2b"/>
+  <text x="132" y="334" font-family="Segoe UI Symbol" font-size="40" fill="#d47aa4">↩</text>
+  <text x="188" y="334" font-family="Segoe UI, Arial" font-size="27" fill="#fff">Draft Reply</text>
+  <line x1="366" y1="292" x2="366" y2="352" stroke="#666" stroke-width="2"/>
+  <circle cx="407" cy="322" r="18" fill="#97001f"/>
+  <path d="M398 322h18" stroke="#fff" stroke-width="4"/>
+  <text x="444" y="334" font-family="Segoe UI, Arial" font-size="25" fill="#fff">Guidance: On</text>
+  <line x1="649" y1="292" x2="649" y2="352" stroke="#666" stroke-width="2"/>
+  <text x="685" y="334" font-family="Segoe UI, Arial" font-size="24" fill="#e8e8e8">Calendar aware · Unsent drafts only</text>
+  <rect x="95" y="388" width="1730" height="603" fill="#202020"/>
+  <rect x="124" y="422" width="470" height="535" fill="#292929"/>
+  <text x="158" y="470" font-family="Segoe UI, Arial" font-size="24" fill="#55baff">Focused</text>
+  <rect x="145" y="500" width="428" height="138" fill="#4a4a4a"/>
+  <text x="177" y="544" font-family="Segoe UI, Arial" font-size="23" fill="#fff" font-weight="650">Martin Schmid</text>
+  <text x="177" y="581" font-family="Segoe UI, Arial" font-size="20" fill="#fff">Draft settlement wording</text>
+  <text x="177" y="615" font-family="Segoe UI, Arial" font-size="18" fill="#ccc">Could you send us a revised proposal?</text>
+  <rect x="663" y="431" width="868" height="486" rx="16" fill="#fafafa" stroke="#cfd4d9" stroke-width="2"/>
+  <rect x="663" y="431" width="868" height="72" rx="16" fill="#fff"/>
+  <rect x="663" y="487" width="868" height="16" fill="#fff"/>
+  <text x="707" y="477" font-family="Segoe UI, Arial" font-size="20" font-weight="750" fill="#97001f">DOBBY  |  PRIVATE BY SEQUESTER</text>
+  <text x="707" y="557" font-family="Segoe UI, Arial" font-size="34" font-weight="650" fill="#17212b">Anything Dobby should consider?</text>
+  <text x="707" y="603" font-family="Segoe UI, Arial" font-size="19" fill="#5c6773">Optional guidance for “Draft settlement wording”</text>
+  <rect x="707" y="637" width="780" height="145" rx="8" fill="#fff" stroke="#aeb6bd" stroke-width="2"/>
+  <text x="732" y="678" font-family="Segoe UI, Arial" font-size="20" fill="#28323c">Keep the tone constructive. Confirm that we can accept the proposed</text>
+  <text x="732" y="713" font-family="Segoe UI, Arial" font-size="20" fill="#28323c">payment date, but do not concede costs. Ask for a clean execution copy.</text>
+  <text x="707" y="824" font-family="Segoe UI, Arial" font-size="16" fill="#68737d">These comments and the selected email are sent to the private Sequester gateway.</text>
+  <rect x="1242" y="852" width="111" height="48" rx="7" fill="#fff" stroke="#b9c0c6"/>
+  <text x="1270" y="884" font-family="Segoe UI, Arial" font-size="19" fill="#25313a">Cancel</text>
+  <rect x="1360" y="852" width="127" height="48" rx="7" fill="#97001f"/>
+  <text x="1381" y="884" font-family="Segoe UI, Arial" font-size="17" fill="#fff">Create draft</text>
+</svg>

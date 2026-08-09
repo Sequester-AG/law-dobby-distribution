@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy — Dobby for Outlook</title>
+  <link rel="stylesheet" href="../assets/site.css">
+</head>
+<body>
+  <header class="topbar"><nav class="nav">
+    <a class="brand" href="../"><img src="../assets/dobby-logo.png" alt=""><span>Dobby for Outlook</span></a>
+    <span class="links"><a href="./">Privacy</a><a href="../support/">Support</a><a href="../license/">License</a></span>
+  </nav></header>
+  <main>
+    <p class="eyebrow">Privacy policy</p>
+    <h1>Dobby for Outlook</h1>
+    <p class="lead">Effective 9 August 2026. This policy explains what the Dobby Outlook add-in processes and how users remain in control.</p>
+
+    <h2>Who provides Dobby</h2>
+    <p>Dobby is provided by Sequester AG for authorised customer organisations and their users. The user's organisation determines which mailbox information may be processed and ordinarily acts as controller for its professional email data. Sequester provides the add-in and private gateway under the applicable service agreement.</p>
+
+    <h2>Information processed</h2>
+    <p>When a user requests a reply draft, Dobby may process the selected email's sender, recipients, subject, and the configured portion of its body. If the user enables guidance, the user's drafting comments are included. If calendar awareness is enabled, Dobby adds only calculated free-time windows.</p>
+    <p>Dobby does not send appointment titles, attendees, locations, descriptions, or notes to the gateway. It does not automatically send email.</p>
+
+    <h2>Purpose and destination</h2>
+    <p>The information is sent over HTTPS to the private <code>pst.sequester.ai</code> gateway solely to generate the requested draft. The gateway may route a request to the private model route configured for the customer. Gateway processing, retention, and any approved subprocessors are governed by the customer's Sequester service agreement and gateway configuration.</p>
+
+    <h2>Local storage</h2>
+    <p>The API key is stored in Windows Credential Manager for the current Windows user. Non-secret preferences and local operational diagnostics are stored under the user's local application-data folder. Completed replies are saved as ordinary unsent Outlook drafts.</p>
+
+    <h2>Telemetry and advertising</h2>
+    <p>The add-in does not contain advertising, sell personal information, or perform cross-context behavioural tracking. It does not transmit Outlook content merely because Outlook is open.</p>
+
+    <h2>User controls</h2>
+    <p>Users can disable calendar awareness and background drafting, remove the stored API key, uninstall Dobby, and delete generated drafts through Outlook. Access, correction, deletion, restriction, or objection requests concerning professional mailbox data should normally be directed to the user's organisation.</p>
+
+    <h2>Security</h2>
+    <p>Dobby restricts its configured remote endpoint to the Sequester gateway, uses HTTPS, stores credentials using Windows Credential Manager, and requires the user to review drafts before sending. No security measure can eliminate every risk, so users should follow their organisation's confidentiality and information-security policies.</p>
+
+    <h2>Children</h2>
+    <p>Dobby is business software and is not directed to children.</p>
+
+    <h2>Changes and contact</h2>
+    <p>Material changes will be published on this page with an updated effective date. For questions, use the <a href="../support/">Dobby support page</a>. Do not post confidential client or mailbox content in a public support request.</p>
+  </main>
+  <footer>© 2026 Sequester AG.</footer>
+</body>
+</html>

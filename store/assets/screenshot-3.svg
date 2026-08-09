@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#f3f4f6"/>
+  <text x="90" y="90" font-family="Segoe UI, Arial" font-size="46" font-weight="700" fill="#17212b">Private setup with a user-supplied API key</text>
+  <text x="92" y="135" font-family="Segoe UI, Arial" font-size="23" fill="#5c6773">The Store installer contains no gateway credential. Each authorised user completes setup locally.</text>
+  <rect x="178" y="184" width="1564" height="820" rx="22" fill="#202020"/>
+  <rect x="206" y="212" width="1508" height="92" rx="13" fill="#2b2b2b"/>
+  <text x="249" y="270" font-family="Segoe UI, Arial" font-size="27" fill="#fff">Dobby</text>
+  <text x="356" y="270" font-family="Segoe UI, Arial" font-size="24" fill="#ddd">Draft Reply</text>
+  <text x="529" y="270" font-family="Segoe UI, Arial" font-size="24" fill="#ddd">Ready · On demand</text>
+  <rect x="454" y="336" width="1010" height="620" rx="16" fill="#fafafa" stroke="#cbd1d6" stroke-width="2"/>
+  <text x="502" y="390" font-family="Segoe UI, Arial" font-size="20" font-weight="750" fill="#97001f">WELCOME TO DOBBY  |  PRIVATE BY SEQUESTER</text>
+  <text x="502" y="444" font-family="Segoe UI, Arial" font-size="31" font-weight="650" fill="#17212b">Complete your private model setup</text>
+  <text x="502" y="486" font-family="Segoe UI, Arial" font-size="18" fill="#5c6773">Enter the key supplied separately by Sequester. It is stored in Windows Credential Manager.</text>
+  <text x="502" y="548" font-family="Segoe UI, Arial" font-size="18" fill="#27313a">Gateway endpoint</text>
+  <rect x="736" y="516" width="672" height="48" rx="6" fill="#fff" stroke="#aeb6bd"/>
+  <text x="757" y="548" font-family="Consolas, monospace" font-size="18" fill="#27313a">https://pst.sequester.ai</text>
+  <text x="502" y="614" font-family="Segoe UI, Arial" font-size="18" fill="#27313a">Gateway API key</text>
+  <rect x="736" y="582" width="672" height="48" rx="6" fill="#fff" stroke="#aeb6bd"/>
+  <text x="757" y="614" font-family="Segoe UI, Arial" font-size="24" letter-spacing="4" fill="#27313a">••••••••••••••••••••••••</text>
+  <text x="502" y="680" font-family="Segoe UI, Arial" font-size="18" fill="#27313a">Private model</text>
+  <rect x="736" y="648" width="530" height="48" rx="6" fill="#fff" stroke="#aeb6bd"/>
+  <text x="757" y="680" font-family="Segoe UI, Arial" font-size="18" fill="#27313a">Qwen 3.6 — private drafting</text>
+  <rect x="1280" y="648" width="128" height="48" rx="6" fill="#fff" stroke="#aeb6bd"/>
+  <text x="1299" y="679" font-family="Segoe UI, Arial" font-size="17" fill="#27313a">Refresh</text>
+  <rect x="505" y="733" width="22" height="22" rx="4" fill="#97001f"/>
+  <path d="M511 744l5 5 8-11" fill="none" stroke="#fff" stroke-width="3"/>
+  <text x="540" y="751" font-family="Segoe UI, Arial" font-size="18" fill="#27313a">Use calculated Outlook free time for meeting suggestions</text>
+  <rect x="505" y="779" width="22" height="22" rx="4" fill="#fff" stroke="#88929c"/>
+  <text x="540" y="797" font-family="Segoe UI, Arial" font-size="18" fill="#27313a">Create drafts automatically for new Inbox email</text>
+  <rect x="1064" y="857" width="162" height="50" rx="7" fill="#fff" stroke="#adb5bd"/>
+  <text x="1088" y="889" font-family="Segoe UI, Arial" font-size="18" fill="#27313a">Test private route</text>
+  <rect x="1240" y="857" width="168" height="50" rx="7" fill="#97001f"/>
+  <text x="1264" y="889" font-family="Segoe UI, Arial" font-size="18" fill="#fff">Save and finish</text>
+</svg>

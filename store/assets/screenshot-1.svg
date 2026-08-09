@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1080" viewBox="0 0 1920 1080">
+  <rect width="1920" height="1080" fill="#f3f4f6"/>
+  <text x="90" y="90" font-family="Segoe UI, Arial" font-size="46" font-weight="700" fill="#17212b">Create a private reply draft in one click</text>
+  <text x="92" y="135" font-family="Segoe UI, Arial" font-size="23" fill="#5c6773">Dobby works inside classic Outlook and never sends email automatically.</text>
+  <rect x="70" y="180" width="1780" height="835" rx="22" fill="#141414"/>
+  <rect x="70" y="180" width="1780" height="74" rx="22" fill="#202020"/>
+  <rect x="70" y="231" width="1780" height="23" fill="#202020"/>
+  <text x="105" y="225" font-family="Segoe UI, Arial" font-size="24" fill="#f4f4f4">File</text>
+  <text x="186" y="225" font-family="Segoe UI, Arial" font-size="24" fill="#f4f4f4">Home</text>
+  <text x="292" y="225" font-family="Segoe UI, Arial" font-size="24" fill="#f4f4f4">Send / Receive</text>
+  <text x="493" y="225" font-family="Segoe UI, Arial" font-size="24" fill="#f4f4f4">View</text>
+  <text x="574" y="225" font-family="Segoe UI, Arial" font-size="24" fill="#fff" font-weight="700">Dobby</text>
+  <rect x="571" y="242" width="74" height="4" fill="#4aa8e8"/>
+  <rect x="92" y="264" width="1736" height="86" rx="13" fill="#292929" stroke="#3b3b3b"/>
+  <text x="126" y="317" font-family="Segoe UI Symbol, Segoe UI" font-size="39" fill="#d47aa4">↩</text>
+  <text x="178" y="319" font-family="Segoe UI, Arial" font-size="27" fill="#fff">Draft Reply</text>
+  <line x1="355" y1="279" x2="355" y2="334" stroke="#5e5e5e" stroke-width="2"/>
+  <text x="389" y="318" font-family="Segoe UI, Arial" font-size="24" fill="#e8e8e8">Ready · On demand</text>
+  <line x1="648" y1="279" x2="648" y2="334" stroke="#5e5e5e" stroke-width="2"/>
+  <text x="682" y="318" font-family="Segoe UI, Arial" font-size="24" fill="#e8e8e8">Guidance: Off</text>
+  <line x1="874" y1="279" x2="874" y2="334" stroke="#5e5e5e" stroke-width="2"/>
+  <text x="910" y="318" font-family="Segoe UI, Arial" font-size="24" fill="#e8e8e8">Calendar aware</text>
+  <line x1="1135" y1="279" x2="1135" y2="334" stroke="#5e5e5e" stroke-width="2"/>
+  <circle cx="1174" cy="306" r="15" fill="#97001f"/>
+  <path d="M1166 306h16M1174 298v16" stroke="#fff" stroke-width="3"/>
+  <text x="1201" y="318" font-family="Segoe UI, Arial" font-size="24" fill="#e8e8e8">Settings</text>
+  <rect x="92" y="367" width="310" height="624" fill="#111" stroke="#333"/>
+  <text x="125" y="417" font-family="Segoe UI, Arial" font-size="25" font-weight="650" fill="#fff">Favorites</text>
+  <rect x="110" y="440" width="274" height="53" fill="#3f3f3f"/>
+  <text x="137" y="474" font-family="Segoe UI, Arial" font-size="23" font-weight="650" fill="#fff">Inbox</text>
+  <text x="346" y="474" font-family="Segoe UI, Arial" font-size="22" fill="#4fc3ff">3</text>
+  <text x="137" y="536" font-family="Segoe UI, Arial" font-size="22" fill="#eee">Drafts</text>
+  <text x="346" y="536" font-family="Segoe UI, Arial" font-size="22" fill="#4fc3ff">1</text>
+  <text x="137" y="595" font-family="Segoe UI, Arial" font-size="22" fill="#eee">Sent Items</text>
+  <text x="137" y="654" font-family="Segoe UI, Arial" font-size="22" fill="#eee">Archive</text>
+  <text x="137" y="713" font-family="Segoe UI, Arial" font-size="22" fill="#eee">Calendar</text>
+  <rect x="403" y="367" width="510" height="624" fill="#202020" stroke="#333"/>
+  <text x="440" y="418" font-family="Segoe UI, Arial" font-size="23" fill="#55baff">Focused</text>
+  <text x="556" y="418" font-family="Segoe UI, Arial" font-size="23" fill="#ddd">Other</text>
+  <rect x="421" y="446" width="474" height="136" fill="#4a4a4a"/>
+  <text x="451" y="485" font-family="Segoe UI, Arial" font-size="22" fill="#fff" font-weight="650">Anna Keller</text>
+  <text x="451" y="520" font-family="Segoe UI, Arial" font-size="20" fill="#fff">Availability for project call</text>
+  <text x="451" y="554" font-family="Segoe UI, Arial" font-size="18" fill="#c9c9c9">Could we find a suitable time next week?</text>
+  <rect x="421" y="590" width="474" height="122" fill="#252525"/>
+  <text x="451" y="630" font-family="Segoe UI, Arial" font-size="22" fill="#fff">Lukas Meier</text>
+  <text x="451" y="665" font-family="Segoe UI, Arial" font-size="20" fill="#fff">Contract review follow-up</text>
+  <text x="451" y="697" font-family="Segoe UI, Arial" font-size="18" fill="#bdbdbd">Thank you for the clear summary.</text>
+  <rect x="421" y="719" width="474" height="122" fill="#252525"/>
+  <text x="451" y="759" font-family="Segoe UI, Arial" font-size="22" fill="#fff">Sophie Martin</text>
+  <text x="451" y="794" font-family="Segoe UI, Arial" font-size="20" fill="#fff">Documents for tomorrow</text>
+  <text x="451" y="826" font-family="Segoe UI, Arial" font-size="18" fill="#bdbdbd">Please find the requested documents attached.</text>
+  <rect x="914" y="367" width="914" height="624" fill="#1b1b1b"/>
+  <text x="967" y="426" font-family="Segoe UI, Arial" font-size="29" fill="#fff" font-weight="650">RE: Availability for project call</text>
+  <line x1="965" y1="451" x2="1777" y2="451" stroke="#3a3a3a"/>
+  <text x="967" y="501" font-family="Segoe UI, Arial" font-size="20" fill="#aaa">To: Anna Keller</text>
+  <text x="967" y="559" font-family="Segoe UI, Arial" font-size="23" fill="#f1f1f1">Guten Tag Frau Keller</text>
+  <text x="967" y="611" font-family="Segoe UI, Arial" font-size="22" fill="#e5e5e5">Vielen Dank für Ihre Nachricht. Gerne können wir das Projekt</text>
+  <text x="967" y="646" font-family="Segoe UI, Arial" font-size="22" fill="#e5e5e5">nächste Woche besprechen. Bei mir würden folgende Zeiten passen:</text>
+  <text x="995" y="704" font-family="Segoe UI, Arial" font-size="22" fill="#e5e5e5">• Mittwoch, 10:00–10:30 Uhr</text>
+  <text x="995" y="742" font-family="Segoe UI, Arial" font-size="22" fill="#e5e5e5">• Donnerstag, 14:00–14:30 Uhr</text>
+  <text x="995" y="780" font-family="Segoe UI, Arial" font-size="22" fill="#e5e5e5">• Freitag, 09:30–10:00 Uhr</text>
+  <text x="967" y="838" font-family="Segoe UI, Arial" font-size="22" fill="#e5e5e5">Bitte lassen Sie mich wissen, welcher Termin für Sie am besten passt.</text>
+  <rect x="1514" y="916" width="258" height="51" rx="7" fill="#97001f"/>
+  <text x="1570" y="950" font-family="Segoe UI, Arial" font-size="21" fill="#fff">Unsent draft</text>
+</svg>
