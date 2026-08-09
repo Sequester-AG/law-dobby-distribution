@@ -44,7 +44,7 @@ Einmalige Ersteinrichtung für benutzerspezifische API-Schlüssel, Modellliste d
 
 ## Anwendbare Lizenzbedingungen
 
-Proprietäre Software. Installation und Nutzung setzen eine Autorisierung gemäss einer anwendbaren Vereinbarung mit Sequester AG und/oder der Organisation der nutzenden Person voraus. Vollständige Bedingungen: https://sequester-ag.github.io/law-dobby-distribution/license/
+Proprietäre Software. Installation und Nutzung setzen eine Autorisierung gemäss einer anwendbaren Vereinbarung mit Sequester AG und/oder der Organisation der nutzenden Person voraus. Vollständige Bedingungen: https://law.sequester.ai/terms
 
 ## Urheberrecht
 

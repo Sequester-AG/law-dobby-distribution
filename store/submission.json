@@ -24,13 +24,13 @@
     "versionedUrl": "https://github.com/Sequester-AG/law-dobby-distribution/releases/download/v0.4.0.0/Dobby-Outlook-Setup-0.4.0.0.exe"
   },
   "urls": {
-    "website": "https://sequester-ag.github.io/law-dobby-distribution/",
-    "privacyPolicy": "https://sequester-ag.github.io/law-dobby-distribution/privacy/",
-    "support": "https://sequester-ag.github.io/law-dobby-distribution/support/",
-    "license": "https://sequester-ag.github.io/law-dobby-distribution/license/"
+    "website": "https://law.sequester.ai",
+    "privacyPolicy": "https://law.sequester.ai/privacy",
+    "support": "https://law.sequester.ai/terms",
+    "license": "https://law.sequester.ai/terms"
   },
   "assets": {
-    "storeLogo1x1": "store/assets/store-logo-1x1.png",
+    "storeLogo1x1": "store/assets/store-logo-1x1-1080.png",
     "screenshots": [
       "store/assets/screenshot-1.png",
       "store/assets/screenshot-2.png",
