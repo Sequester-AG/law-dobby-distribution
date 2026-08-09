@@ -44,7 +44,7 @@ Introduces a one-time first-run setup for user-supplied API keys, gateway-driven
 
 ## Applicable licence terms
 
-Proprietary software. Installation and use require authorisation under an applicable agreement with Sequester AG and/or the user's organisation. Full terms: https://law.sequester.ai/terms
+Proprietary software. Installation and use require authorisation under an applicable agreement with Sequester AG and/or the user's organisation. Full terms: https://vallet.ai/terms
 
 ## Copyright
 

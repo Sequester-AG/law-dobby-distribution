@@ -24,10 +24,10 @@
     "versionedUrl": "https://github.com/Sequester-AG/law-dobby-distribution/releases/download/v0.4.0.0/Dobby-Outlook-Setup-0.4.0.0.exe"
   },
   "urls": {
-    "website": "https://law.sequester.ai",
-    "privacyPolicy": "https://law.sequester.ai/privacy",
-    "support": "https://law.sequester.ai/terms",
-    "license": "https://law.sequester.ai/terms"
+    "website": "https://vallet.ai",
+    "privacyPolicy": "https://vallet.ai/privacy",
+    "support": "https://vallet.ai/terms",
+    "license": "https://vallet.ai/terms"
   },
   "assets": {
     "storeLogo1x1": "store/assets/store-logo-1x1-1080.png",
