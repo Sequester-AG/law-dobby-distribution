@@ -30,7 +30,7 @@
     "license": "https://vallet.ai/terms"
   },
   "assets": {
-    "storeLogo1x1": "store/assets/store-logo-1x1-1080.png",
+    "storeLogo1x1": "store/assets/store-logo-1x1-1080-rgb.png",
     "screenshots": [
       "store/assets/screenshot-1.png",
       "store/assets/screenshot-2.png",
